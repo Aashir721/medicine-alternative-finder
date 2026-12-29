@@ -1,5 +1,9 @@
 # Medicine Alternative Finder
 
+[![Tests](https://github.com/Aashir721/medicine-alternative-finder/actions/workflows/tests.yml/badge.svg)](https://github.com/Aashir721/medicine-alternative-finder/actions/workflows/tests.yml)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-blue)
+![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Web%20%7C%20Android-informational)
+
 Find cheaper brands with the same active ingredient, for 385,069 medicines in 5 countries (Pakistan, India, Bangladesh, United States, Canada), on Windows desktop, in the browser and on Android.
 
 > **Information only, not medical advice.** Always confirm a change of medicine with a doctor or pharmacist (see [Medical safety](#medical-safety)).
@@ -83,6 +87,13 @@ Android_App/android_app/www/  (+ copy in android/app/src/main/assets/public/)
 
 ## Quick start
 **Python app (Windows)**
+
+```powershell
+git clone https://github.com/Aashir721/medicine-alternative-finder.git
+cd medicine-alternative-finder
+python run_project.py
+```
+
 1. Install Python 3 with tkinter (tested with Python 3.13).
 2. Double-click `run_project.py` in this folder (or run `python run_project.py`). On the first run it creates `Python_App\.venv` and installs the packages (one time, needs internet). The medicine data ships with the project.
 3. Enter your name, age and country, press **Start**; the finder opens in your browser. Close the small window to stop.
@@ -150,6 +161,9 @@ Folder names such as `Python_App/` and `Android_App/` are kept as they are becau
 ## Documentation
 - [Python App README](Python_App/README.md) - run, files, tests, data update.
 - [Android App README](Android_App/README.md) - install, files, build.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 No license has been chosen yet. Data licences are listed per source above.
