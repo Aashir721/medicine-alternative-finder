@@ -162,6 +162,9 @@ Folder names such as `Python_App/` and `Android_App/` are kept as they are becau
 - [Python App README](Python_App/README.md) - run, files, tests, data update.
 - [Android App README](Android_App/README.md) - install, files, build.
 
+## Future project
+**Seat Belt and Helmet Validation** - a web app that checks photos and videos for seat belts and helmets and reads number plates, with a person making the final decision. Not published yet.
+
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
