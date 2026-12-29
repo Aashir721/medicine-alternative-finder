@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+Python_App/.venv/
+
+# Personal / runtime data (never commit)
+Python_App/user_profile.json
+Python_App/drug_info_cache.json
+Python_App/drug_info_cache.json.tmp
+
+# Signing secrets (never commit)
+*.keystore
+*.jks
+keystore.properties
+
+# Node / Android build output
+node_modules/
+Android_App/android_app/android/build/
+Android_App/android_app/android/app/build/
+Android_App/android_app/android/capacitor-cordova-android-plugins/build/
+Android_App/android_app/android/.gradle/
+Android_App/android_app/android/local.properties
+.gradle/
+
+# Large binaries (build artifacts and media, kept on disk only)
+*.apk
+*.exe
+*.mp4

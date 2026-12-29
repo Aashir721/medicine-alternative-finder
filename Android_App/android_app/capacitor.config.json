@@ -1,0 +1,8 @@
+{
+  "appId": "com.altmed.recommender",
+  "appName": "AltMedRecommender",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
